@@ -14,8 +14,8 @@ statemachine class W3Poster extends CGameplayEntity
 	editable var camera					 	: CEntityTemplate;
 	editable var factOnRead				 	: string;
 	editable var factOnInteraction			: string;
-	editable var blendInTime				: float; default blendInTime = 0.f;
-	editable var blendOutTime				: float; default blendOutTime = 0.f;
+	editable var blendInTime				: float; default blendInTime = 1.0f;//MOD ADD BLEND 0.f
+	editable var blendOutTime				: float; default blendOutTime = 1.0f;//MOD ADD BLEND 0.f
 	editable var fadeStartDuration			: float; default fadeStartDuration =  1.5;
 	editable var fadeEndDuration			: float; default fadeEndDuration =  1.5;
 	editable var focusModeHighlight			: EFocusModeVisibility; default focusModeHighlight = FMV_Interactive;
