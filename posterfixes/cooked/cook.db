@@ -1,0 +1,16 @@
+{
+    "files": [
+        {
+            "path": "scripts\\game\\gameplay\\poster.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "7D722E39-5F38E83B-D01FBA84-9A34B62E"
+        },
+        {
+            "path": "scripts\\game\\gui\\menus\\postermenu.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "3DC54079-D02F1B0C-2EE34D62-FCB8BCE5"
+        }
+    ]
+}

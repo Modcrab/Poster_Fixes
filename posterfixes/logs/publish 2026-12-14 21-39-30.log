@@ -1,0 +1,599 @@
+[2026.12.14 21:39:30][Info][Editor] ModCooker: Step Clean has been started!
+[2026.12.14 21:39:30][Info][Editor] ModCooker: Step Clean has finished!
+[2026.12.14 21:39:31][Info][Core] Reachability		 47.51 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.24 ms
+[2026.12.14 21:39:31][Info][Core] GC 106075->100633, 394 roots, 75.86 ms
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step Analyze has been started!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step Analyze has finished!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileShaders has been started!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileShaders has finished!
+[2026.12.14 21:39:31][Info][WCC] Parsed seed list 'in memory', found 2 seed files to cook, skipped 0
+[2026.12.14 21:39:31][Info][WCC] Loading cooker data base...
+[2026.12.14 21:39:31][Error][Core] CreateFile failed to open 'c:\the_witcher_3\modcrab\repos\poster_fixes\posterfixes\cooked\cook.db' for reading. GetLastError() returned 0x2
+[2026.12.14 21:39:31][Warning][WCC] Failed to load existing cooking data base from 'c:\the_witcher_3\modcrab\repos\poster_fixes\posterfixes\cooked\cook.db'. New one will be generated.
+[2026.12.14 21:39:31][Info][Cooker] Initializing texture cache...
+[2026.12.14 21:39:31][Info][WCC] Found 2 files in the initial cooking list
+[2026.12.14 21:39:31][Info][Game] CDLCManager::Scan started with scanType=Normal
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\bob\activation_bob.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\bob\bob.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc1\dlc1.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc2\dlc2.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc3\dlc3.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc4\dlc4.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc5\dlc5.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc6\dlc6.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc7\dlc7.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc8\dlc8.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc9\dlc9.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc10\dlc10.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc11\dlc11.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc11\off_dlc11.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc12\dlc12.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc13\dlc13.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc14\dlc14.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc15\dlc15.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc16\dlc16.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc17\dlc17.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc18\dlc18.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\dlc20\dlc20.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] Found reddlc file 'dlc\ep1\ep1.reddlc', isRuntimeAttached=0; addDlcFile=1, scanType=Normal, requiredContent='None'
+[2026.12.14 21:39:31][Info][Game] [DLC] Found 23 DLC definition files
+[2026.12.14 21:39:31][Info][Game] [DLC] No new DLCs found since last scan
+[2026.12.14 21:39:31][Info][WCC] PagefileUsage: 6.3 GB
+[2026.12.14 21:39:31][Info][WCC] PeakPagefileUsage: 6.4 GB
+[2026.12.14 21:39:31][Info][WCC] WorkingSetSize: 2.1 GB
+[2026.12.14 21:39:31][Info][WCC] PeakWorkingSetSize: 3.0 GB
+[2026.12.14 21:39:31][Info][WCC] Start cooking 'scripts\game\gameplay\poster.ws' (isSeedFile: 1)
+[2026.12.14 21:39:31][Warning][Core] File magic is invalid (2FBFBBEF != 57325243), file is not a resource.
+[2026.12.14 21:39:31][Error][Core] Dynamic class resolve for resource 'scripts\game\gameplay\poster.ws' failed!'
+[2026.12.14 21:39:31][Warning][Core] File magic is invalid (2FBFBBEF != 57325243), file is not a resource.
+[2026.12.14 21:39:31][Error][Core] Deserialization failure in file 'scripts\game\gameplay\poster.ws'
+[2026.12.14 21:39:31][Error][Core] !!! LOADING FAILED !!! 
+[2026.12.14 21:39:31][Error][Core] Unable to load 'scripts\game\gameplay\poster.ws' 
+[2026.12.14 21:39:31][Error][WCC] Failed to load 'scripts\game\gameplay\poster.ws' - is this a resource
+[2026.12.14 21:39:31][Error][WCC] Failed to cook 'scripts\game\gameplay\poster.ws' !
+[2026.12.14 21:39:31][Info][WCC] Start cooking 'scripts\game\gui\menus\postermenu.ws' (isSeedFile: 1)
+[2026.12.14 21:39:31][Warning][Core] File magic is invalid (2FBFBBEF != 57325243), file is not a resource.
+[2026.12.14 21:39:31][Error][Core] Dynamic class resolve for resource 'scripts\game\gui\menus\postermenu.ws' failed!'
+[2026.12.14 21:39:31][Warning][Core] File magic is invalid (2FBFBBEF != 57325243), file is not a resource.
+[2026.12.14 21:39:31][Error][Core] Deserialization failure in file 'scripts\game\gui\menus\postermenu.ws'
+[2026.12.14 21:39:31][Error][Core] !!! LOADING FAILED !!! 
+[2026.12.14 21:39:31][Error][Core] Unable to load 'scripts\game\gui\menus\postermenu.ws' 
+[2026.12.14 21:39:31][Error][WCC] Failed to load 'scripts\game\gui\menus\postermenu.ws' - is this a resource
+[2026.12.14 21:39:31][Error][WCC] Failed to cook 'scripts\game\gui\menus\postermenu.ws' !
+[2026.12.14 21:39:31][Info][Core] Reachability		 25.57 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.20 ms
+[2026.12.14 21:39:31][Info][Core] GC 100635->100633, 394 roots, 25.83 ms
+[2026.12.14 21:39:31][Info][WCC] Cooker data base saved in 0.00s (2 entries, 0.00 MB)
+[2026.12.14 21:39:31][Info][WCC] Cooking finished in 0.03s
+[2026.12.14 21:39:31][Info][WCC] Cooked 2 files in total
+[2026.12.14 21:39:31][Info][WCC] Total loading time: 0.00s
+[2026.12.14 21:39:31][Info][WCC] Total saving time: 0.00s
+[2026.12.14 21:39:31][Info][WCC] Total cooking time: 0.00s (0 objects)
+[2026.12.14 21:39:31][Info][WCC] Per class cooking stats (0 classes):
+[2026.12.14 21:39:31][Info][WCC] Cooker data base saved in 0.00s (2 entries, 0.00 MB)
+[2026.12.14 21:39:31][Info][Cooker] Flushing texture cache...
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step Cook has been started!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step Cook has finished!
+[2026.12.14 21:39:31][Error][SoundModCooker] Fatal Error: Wwise installation not found, please install it from https://www.audiokinetic.com/
+ - The version must be 2023.1
+
+The Editor searches in these places (in this order):
+ - In the default installation folder: "C:\Program Files (x86)\Audiokinetic\Wwise..."
+ - In the system's PATH, as "WwiseConsole.exe"
+ - In "tools\wwise\x64\Release\bin\WwiseConsole.exe"
+You can manually set the path in the Main Window: Tools/Sound/Set Wwise path..."
+
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileSounds has been started!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileSounds has finished!
+[2026.12.14 21:39:31][Info][Core] Reachability		 21.62 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 21.80 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 19.37 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 19.56 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 17.84 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.18 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 18.04 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 15.12 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 15.31 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 14.38 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 14.57 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.85 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.18 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 14.04 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.87 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 14.05 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.88 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.18 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 14.07 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.13 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.18 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.33 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.67 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.86 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 12.94 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.12 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.81 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.99 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.63 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.19 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.83 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.30 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.49 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.55 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.74 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.30 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.49 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.54 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.73 ms
+[2026.12.14 21:39:31][Info][Core] Reachability		 13.09 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 13.27 ms
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileSpeech has been started!
+[2026.12.14 21:39:31][Info][Editor] ModCooker: Step CompileSpeech has finished!
+[2026.12.14 21:39:31][Info][Core] Reachability		 15.38 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.16 ms
+[2026.12.14 21:39:31][Info][Core] GC 100633->100633, 394 roots, 15.56 ms
+[2026.12.14 21:39:31][Info][Core] Collecting list of scriptables.
+[2026.12.14 21:39:31][Info][Engine] User input mappings loaded.
+[2026.12.14 21:39:31][Info][Game] [DLCManager] Found information about 21 DLCs
+[2026.12.14 21:39:31][Info][Core] Snapshot from 104501 scriptables ( 11274 properties ) built in 0.07s
+[2026.12.14 21:39:31][Info][Core] Scheduled 1052 non-scriptable default objects for destruction.
+[2026.12.14 21:39:31][Info][Core] Reachability		 18.97 ms
+[2026.12.14 21:39:31][Info][Core] Collecting unreachables 0.16 ms
+[2026.12.14 21:39:31][Info][Core] GC 101144->101143, 889 roots, 19.20 ms
+[2026.12.14 21:39:31][Info][Core] Scheduled 7019 default objects for destruction.
+[2026.12.14 21:39:31][Info][Core] Scriptable default objects in object list after DestroyDefaultObjects(): 733.
+[2026.12.14 21:39:31][Info][Core] Scriptable default objects in classes after DestroyDefaultObjects(): 0.
+[2026.12.14 21:39:32][Info][Core] Clearing script definitions.
+[2026.12.14 21:39:32][Info][Core] [Script]: Parsing 1524 script files...
+[2026.12.14 21:39:35][Info][Core] Script functions: parsed in 3.62s
+[2026.12.14 21:39:35][Info][Core] Scripts parsed in 3.62s
+[2026.12.14 21:39:35][Info][Core] Clearing script definitions.
+[2026.12.14 21:39:35][Info][Core] [Script]: Creating types (4778 types)...
+[2026.12.14 21:39:35][Info][Core] [Script]: Creating types (4018 classes)...
+[2026.12.14 21:39:35][Info][Core] Reindexed 7020 classes in 1.626ms
+[2026.12.14 21:39:35][Info][Core] [Script]: Creating functions...
+[2026.12.14 21:39:35][Info][Core] [Script]: Scanning for incomplete classes...
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ability\PlayerAbilityManager.ws[6]: Class W3PlayerAbilityManager is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ability\PlayerAbilityManager.ws[6]:  - 'OnEssenceChanged' in base class 'W3AbilityManager'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[15]: Class CCameraPivotPositionControllerJump is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[15]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[15]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[6]: Class CCameraPivotPositionControllerExplorationInteraction is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[6]: Class CCameraPivotPositionControllerDrift is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\keepRelativePosition.ws[6]: Class CCameraPivotPositionControllerKeepRelative is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\keepRelativePosition.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\keepRelativePosition.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\slideCamera.ws[6]: Class CCameraPivotPositionControllerSlide is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\slideCamera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\slideCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\camera.ws[6]: Class ThrowingCamera is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]: Class ARDebugCameraRot is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7399]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]: Class CCameraRotationControllerDrift is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]: Class CCameraRotationControllerInteraction is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]: Class CCameraRotationControllerJump is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]: Class W3MeditationCameraRotationController is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\cameras\exploration\meditation.ws[6]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7414]: Class ARDebugCameraDist is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7414]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7414]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[7414]:  - 'ControllerSetDesiredDistance' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\states\movable.ws[133]: Class CMoveTRGPlayerManualMovement is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\states\movable.ws[133]:  - 'UpdateChannels' in base class 'CMoveTRGScript'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\behavior_tree\tasks\animals\btTaskAnimalFlee.ws[6]: Class CMoveTRGAnimalFlee is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\behavior_tree\tasks\animals\btTaskAnimalFlee.ws[6]:  - 'UpdateChannels' in base class 'CMoveTRGScript'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\gameDifficulty.ws[6]: Class W3QuestCond_gameDifficulty is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\gameDifficulty.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\gameDifficulty.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]: Class W3QuestCond_GlobalAttitude is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\chosenLanguageCondition.ws[62]: Class W3QuestCond_chosenLanguage is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\chosenLanguageCondition.ws[62]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\chosenLanguageCondition.ws[62]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\dialogOrCutsceneFinished.ws[6]: Class W3QuestCond_DialogOrCutsceneFinished is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\dialogOrCutsceneFinished.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\dialogOrCutsceneFinished.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\HudTutorialEnabled.ws[6]: Class W3QuestCond_HudTutorialEnabled is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\HudTutorialEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\HudTutorialEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isDlcEnabled.ws[14]: Class W3QuestCond_IsDLCEnabled is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isDlcEnabled.ws[14]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isDlcEnabled.ws[14]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isOnBoat.ws[6]: Class W3QuestCond_PlayerIsOnBoat is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isOnBoat.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isOnBoat.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isRadialMenuOpened.ws[6]: Class W3QuestCond_IsRadialMenuOpened is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isRadialMenuOpened.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\isRadialMenuOpened.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerHasQuenActive.ws[6]: Class W3QuestCond_PlayerHasQuenActive is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerHasQuenActive.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerHasQuenActive.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerInRunAnimation.ws[6]: Class W3QuestCond_PlayerInRunAnimation is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerInRunAnimation.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerInRunAnimation.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerLevel.ws[6]: Class W3QuestCond_PlayerLevel is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerLevel.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerLevel.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerSkillPoints.ws[6]: Class W3QuestCond_PlayerSkillPoints is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerSkillPoints.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\playerSkillPoints.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questCheckBrazierPuzzleState.ws[6]: Class W3QuestCond_CheckBrazierPuzzleState is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questCheckBrazierPuzzleState.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]: Class W3QuestCond_CurrentQuestMultipleObjectives is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questDialogChoiceCondition.ws[6]: Class W3QuestCond_DialogChoiceCondition is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questDialogChoiceCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questDialogChoiceCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[6]: Class W3QuestCond_PlayerHead is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[46]: Class W3QuestCond_IsGeraltShaved is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[46]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questGeraltHeadCondition.ws[46]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questIsStandardCampaign.ws[6]: Class W3QuestCond_IsStandardCampaign is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questIsStandardCampaign.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questIsStandardCampaign.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questItemSelected.ws[6]: Class W3QuestCond_ItemSelected is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questItemSelected.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questItemSelected.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationsCanResearchAny.ws[6]: Class W3QuestCond_MutationsCanStartResearch is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationsCanResearchAny.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationsCanResearchAny.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationSystemIsEnabled.ws[6]: Class W3QuestCond_MutationSystemIsEnabled is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationSystemIsEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questMutationSystemIsEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questNewGamePlusEnabled.ws[6]: Class W3QuestCond_NewGamePlusEnabled is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questNewGamePlusEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questNewGamePlusEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerSkillLevel.ws[26]: Class W3QuestCond_PlayerSkillLevel is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerSkillLevel.ws[26]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerSkillLevel.ws[26]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerState.ws[20]: Class W3QuestCond_PlayerState is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerState.ws[20]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questPlayerState.ws[20]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]: Class W3QuestCond_TutorialMessagesEnabled is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialIsInitialized.ws[6]: Class W3QuestCond_TutorialIsInitialized is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialIsInitialized.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialIsInitialized.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialSystemIsAvailable.ws[6]: Class W3QuestCond_TutorialSystemIsAvailable is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialSystemIsAvailable.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialSystemIsAvailable.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialWasSeen.ws[6]: Class W3QuestCond_TutorialWasSeen is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialWasSeen.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questTutorialWasSeen.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWasNoticeboardVisited.ws[6]: Class W3QuestCond_WasNoticeboardVisited is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWasNoticeboardVisited.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWasNoticeboardVisited.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[6]: Class W3QuestCond_World is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[30]: Class W3QuestCond_Area is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[30]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\questWorld.ws[30]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\replacer.ws[14]: Class W3QuestCond_ReplacerCondition is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\replacer.ws[14]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\replacer.ws[14]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\uiAnyMenuOpened.ws[6]: Class W3QuestCond_UIAnyMenuOpened is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\uiAnyMenuOpened.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\uiAnyMenuOpened.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedFocus.ws[6]: Class W3QuestCond_UsedFocus is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedFocus.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedFocus.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedMedallion.ws[6]: Class W3QuestCond_UsedMedallion is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedMedallion.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\conditions\usedMedallion.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\horse\horseComponent.ws[6]: Class W3HorseComponent is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\horse\horseComponent.ws[6]:  - 'UpdateLogic' in base class 'CVehicleComponent'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\boat\boatComponent.ws[13]: Class CBoatComponent is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\boat\boatComponent.ws[13]:  - 'InternalGetSpeed' in base class 'CVehicleComponent'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\boat\boatComponent.ws[13]:  - 'StopTheVehicle' in base class 'CVehicleComponent'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\vehicles\boat\boatComponent.ws[13]:  - 'UpdateLogic' in base class 'CVehicleComponent'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]: Class W3FlyingWhale is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'SetAbilityManager' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'CriticalBuffInformBehavior' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'PerformCounterCheck' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'PerformParryCheck' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'IsInAgony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnRagdollOnGround' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnNoLongerInRagdoll' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc.ws[20]: Class CNewNPC is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc.ws[20]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc.ws[20]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc.ws[20]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc.ws[20]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\animal.ws[6]: Class CAnimal is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\animal.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\animal.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\animal.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\animal.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[128]: Class CDettlaffConstruct is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hit_based_npc.ws[6]: Class CHitBasedNPC is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp\dog.ws[6]: Class W3TinyDog is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp\dog.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp\dog.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp\dog.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp\dog.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\merchantNPC.ws[22]: Class W3MerchantNPC is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\merchantNPC.ws[22]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\merchantNPC.ws[22]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\merchantNPC.ws[22]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\merchantNPC.ws[22]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\monsterHuntNPC.ws[6]: Class W3MonsterHuntNPC is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\monsterHuntNPC.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\monsterHuntNPC.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\monsterHuntNPC.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\monsterHuntNPC.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\spawned_obstacles\archesporBulb.ws[6]: Class W3ArchesporBulb is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[6]: Class CDettlaffColumn is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\nightwraith_iris.ws[6]: Class W3NightWraithIris is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\DogNPC.ws[6]: Class W3DogNPC is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\DogNPC.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\DogNPC.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\DogNPC.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\DogNPC.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\rat.ws[6]: Class W3Rat is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\rat.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\rat.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\rat.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\rat.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ghosts\ghost.ws[6]: Class CGhost is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ghosts\ghost.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ghosts\ghost.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ghosts\ghost.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\ghosts\ghost.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\monsters\heartMiniboss.ws[6]: Class CHeartMiniboss is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\monsters\heartMiniboss.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\monsters\heartMiniboss.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\monsters\heartMiniboss.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\monsters\heartMiniboss.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]: Class W3Replacer is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'IsInitialized' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\replacer.ws[6]:  - 'GetEquippedSword' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]: Class W3ReplacerCiri is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\ciri.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]: Class W3ReplacerCommoner is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'IsInitialized' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\replacers\commoner.ws[6]:  - 'GetEquippedSword' in base class 'CR4Player'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\playerWitcher.ws[35]: Class W3PlayerWitcher is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\playerWitcher.ws[35]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]: Class W3ProjectileShooterTest is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'SetAbilityManager' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'CriticalBuffInformBehavior' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'PerformCounterCheck' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'PerformParryCheck' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'IsInAgony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'Agony' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'OnRagdollOnGround' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'OnNoLongerInRagdoll' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\temp.ws[1741]:  - 'FinishQuen' in base class 'CActor'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\throwable.ws[6]: Class CThrowable is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\throwable.ws[6]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[127]: Class W3DeflectableAdvancedProjectile is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[127]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[208]: Class W3BoulderProjectile is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[208]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2027]: Class W3IceSpearProjectile is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2027]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2150]: Class W3SpawnMeteor is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2150]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2290]: Class W3AirDrainProjectile is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\projectile\advancedProjectile.ws[2290]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\petards\whiteFrost.ws[196]: Class W3WhiteFrostWaveProjectile is not marked as abstract, but has missing functions!
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\petards\whiteFrost.ws[196]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.12.14 21:39:35][Info][Core] [Script]: Creating properties...
+[2026.12.14 21:39:35][Info][Core] [Script]: Binding functions...
+[2026.12.14 21:39:35][Info][Core] [Script]: Creating default values...
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\rangedWeapons\rangedWeapon.ws[6]: State machine 'RangedWeapon' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\backgroundNPCPair.ws[40]: State machine 'W3NPCBackgroundPair' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\npc\npc_custom_classes\hornetSwarm.ws[6]: State machine 'W3HornetSwarm' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\interactive\toxicCloudEntity.ws[12]: State machine 'W3ToxicCloud' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\interactive\beeSwarm.ws[6]: State machine 'W3BeeSwarm' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\board.ws[27]: State machine 'W3NoticeBoard' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\interactive_objects\W3DestroyableTerrain.ws[6]: State machine 'W3DestroyableTerrain' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\interactive\witcherBed.ws[6]: State machine 'W3WitcherBed' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\player.ws[13]: State machine 'CPlayer' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\throwables\throwable.ws[6]: State machine 'CThrowable' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\interactive\beehiveStandingEntity.ws[6]: State machine 'W3BeehiveStandingEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\interactive\gate.ws[6]: State machine 'CGateEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\signEntity.ws[6]: State machine 'W3SignEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\yrdenEntity.ws[29]: State machine 'W3YrdenEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\igniEntity.ws[30]: State machine 'W3IgniEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\quenEntity.ws[18]: State machine 'W3QuenEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\axiiEntity.ws[12]: State machine 'W3AxiiEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\items\spells\aardEntity.ws[46]: State machine 'W3AardEntity' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\gameplay\devices\elevator.ws[450]: State machine 'W3Elevator' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\quests\tutorialManager\tutorialManagerUIHandler.ws[9]: State machine 'W3TutorialManagerUIHandler' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\playerWeaponHolster.ws[6]: State machine 'WeaponHolster' has no autostate.
+[2026.12.14 21:39:35][Warning][Core] [Script]: Warning game\player\playerAiming.ws[12]: State machine 'PlayerAiming' has no autostate.
+[2026.12.14 21:39:35][Info][Core] [Script]: Compiling functions...
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\gameplay\items\rangedWeapons\rangedWeapon.ws[1089]: Entry function 'DrawEvent' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\vehicles\useVehicle.ws[1097]: Entry function 'AbortAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\vehicles\useVehicle.ws[2102]: Entry function 'WaitForShootingComplete' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\vehicles\horseRiding.ws[97]: Entry function 'ProcessHorseRiding' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\vehicles\sailing.ws[43]: Entry function 'ProcessBoatSailing' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2030]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2035]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2040]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2043]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2050]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\combat.ws[2064]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Warning][Core] [Script]: Warning game\player\states\interactionObject\approachInteraction.ws[72]: Entry function 'InitStateApproachPettingInteraction' should be called only from events or other entry functions.
+[2026.12.14 21:39:37][Info][Core] Script functions: compiled in 2.13s
+[2026.12.14 21:39:37][Info][Core] [Script]: Script functions: generated 1375350 code nodes.
+[2026.12.14 21:39:37][Info][Core] [Script]: Script functions: successfully loaded.
+[2026.12.14 21:39:37][Info][Core] Updating class data layouts...
+[2026.12.14 21:39:37][Info][Core] Class data layouts update iteration #0...
+[2026.12.14 21:39:37][Info][Core] Class data layouts update iteration #1...
+[2026.12.14 21:39:37][Info][Core] Class data layouts update iteration #2...
+[2026.12.14 21:39:37][Info][Core] Class data layouts update iteration #3...
+[2026.12.14 21:39:37][Info][Core] Updating function frame data layouts...
+[2026.12.14 21:39:37][Info][Core] Parsed scripts unit compiled and loaded in 2.31s
+[2026.12.14 21:39:38][Info][Core] [Script]: Parsing 2 script files...
+[2026.12.14 21:39:38][Info][Core] Script functions: parsed in 0.00s
+[2026.12.14 21:39:38][Info][Core] Scripts parsed in 0.00s
+[2026.12.14 21:39:38][Info][Core] [Script]: Creating types (6 types)...
+[2026.12.14 21:39:38][Info][Core] [Script]: Creating types (6 classes)...
+[2026.12.14 21:39:38][Info][Core] Reindexed 7020 classes in 2.105ms
+[2026.12.14 21:39:38][Info][Core] [Script]: Creating functions...
+[2026.12.14 21:39:38][Info][Core] [Script]: Scanning for incomplete classes...
+[2026.12.14 21:39:38][Info][Core] [Script]: Creating properties...
+[2026.12.14 21:39:38][Info][Core] [Script]: Binding functions...
+[2026.12.14 21:39:38][Info][Core] [Script]: Creating default values...
+[2026.12.14 21:39:38][Info][Core] [Script]: Compiling functions...
+[2026.12.14 21:39:38][Info][Core] Script functions: compiled in 0.00s
+[2026.12.14 21:39:38][Info][Core] [Script]: Script functions: generated 648 code nodes.
+[2026.12.14 21:39:38][Info][Core] [Script]: Script functions: successfully loaded.
+[2026.12.14 21:39:38][Info][Core] Updating class data layouts...
+[2026.12.14 21:39:38][Info][Core] Class data layouts update iteration #0...
+[2026.12.14 21:39:38][Info][Core] Updating function frame data layouts...
+[2026.12.14 21:39:38][Info][Core] Parsed scripts unit compiled and loaded in 0.01s
+[2026.12.14 21:39:38][Info][Core] Scriptable default objects in object list (after layout update): 740.
+[2026.12.14 21:39:38][Info][Core] Scriptable default objects in classes (after layout update): 0.
+[2026.12.14 21:39:38][Info][Core] Rebuilding script data caches.
+[2026.12.14 21:39:38][Info][Core] Updating class data layouts...
+[2026.12.14 21:39:38][Info][Core] Class data layouts update iteration #0...
+[2026.12.14 21:39:38][Info][Core] Updating function frame data layouts...
+[2026.12.14 21:39:38][Info][Core] Restoring 104501 scriptables' data.
+[2026.12.14 21:39:38][Info][Core] Reachability		 20.70 ms
+[2026.12.14 21:39:38][Info][Core] Collecting unreachables 0.17 ms
+[2026.12.14 21:39:38][Info][Core] GC 101150->101150, 896 roots, 20.90 ms
+[2026.12.14 21:39:38][Info][Core] Notifying 104501 scriptables of reload.
+[2026.12.14 21:39:38][Info][Core] Scriptables reloaded.
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CompileScripts has been started!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CompileScripts has finished!
+[2026.12.14 21:39:38][Info][WCC] Loading cooker data base...
+[2026.12.14 21:39:38][Info][WCC] Parsing cooker data base...
+[2026.12.14 21:39:38][Info][WCC] Parsed 2 existing entries from cooker data base in 0.00s
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CollisionCache has been started!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CollisionCache has finished!
+[2026.12.14 21:39:38][Info][WCC] Loading cooker data base...
+[2026.12.14 21:39:38][Info][WCC] Parsing cooker data base...
+[2026.12.14 21:39:38][Info][WCC] Parsed 2 existing entries from cooker data base in 0.00s
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step TextureCache has been started!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step TextureCache has finished!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CreateBundles has been started!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CreateBundles has finished!
+[2026.12.14 21:39:38][Info][WCC] Loaded 0 bundles with 0 entries
+[2026.12.14 21:39:38][Info][WCC] Ignored censorship for 0 files
+[2026.12.14 21:39:38][Info][WCC] Analyzing buffers....
+[2026.12.14 21:39:38][Info][WCC] Number of buffers: 0
+[2026.12.14 21:39:38][Info][WCC] Number of files with buffers: 0
+[2026.12.14 21:39:38][Info][WCC] Max buffer ID: 0
+[2026.12.14 21:39:38][Info][Core] Found 1 directories in bundle file mapping (0 files)
+[2026.12.14 21:39:38][Info][Core] Used 0.00KB for directory names
+[2026.12.14 21:39:38][Info][Core] Used 0.00KB for file names
+[2026.12.14 21:39:38][Error][Editor] Could not remove directory: 'c:\the_witcher_3\modcrab\repos\poster_fixes\posterfixes\packed\dlc\'
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CreateMetadataStores has been started!
+[2026.12.14 21:39:38][Info][Editor] ModCooker: Step CreateMetadataStores has finished!
