@@ -5262,10 +5262,16 @@
             "dataCRC": 11307267256904353497
         },
         {
-            "path": "scripts\\game\\gameplay\\poster.ws",
+            "path": "scripts\\annotation.ws",
             "level": 0,
             "seed": 1,
-            "id": "7D722E39-5F38E83B-D01FBA84-9A34B62E"
+            "id": "7FC62267-D0D92013-37AAD889-4F8F0A6F"
+        },
+        {
+            "path": "scripts\\game\\gui\\hud\\modules\\hudmoduleinteractions.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "4B37B98B-F30A9896-A3C1E711-E803EF02"
         }
     ]
 }
