@@ -708,14 +708,6 @@ class CR4HudModuleInteractions extends CR4HudModuleBase
 	{
 		m_forceUpdate = true;
 	}
-
-	// modcrab++
-	public function ModcrabForceHideForPoster()
-	{		
-		m_previouslyShow = false;
-		ShowElement(false, true);
-	}
-	// modcrab--
 }
 
 exec function yen1()
