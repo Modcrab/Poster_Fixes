@@ -73,6 +73,12 @@ statemachine class W3Poster extends CGameplayEntity
 		var itemL : W3UsableItem;
 		
 		
+
+		// modcrab++
+		var interactionModule : CR4HudModuleInteractions;
+		var hud : CR4ScriptedHud;
+		// modcrab--
+
 		thePlayer.SetActivePoster( this );
 		
 		if ( thePlayer.IsHoldingItemInLHand () )
@@ -94,6 +100,18 @@ statemachine class W3Poster extends CGameplayEntity
 		theInput.StoreContext( 'EMPTY_CONTEXT' );
 		thePlayer.BlockAction(EIAB_Interactions, 'Poster' );
 		thePlayer.SetHideInGame( true );
+
+		// modcrab++
+		hud = (CR4ScriptedHud)(theGame.GetHud());
+		if (hud)
+		{			
+			interactionModule = (CR4HudModuleInteractions)(hud.GetHudModule(NameToString('InteractionsModule')));
+			if (interactionModule)
+			{
+				interactionModule.ModcrabForceHideForPoster();
+			}
+		}
+		// modcrab--
 
 		spawnedCamera = (CStaticCamera)theGame.CreateEntity( camera, GetWorldPosition(), GetWorldRotation() );
 		spawnedCamera.deactivationDuration = blendOutTime;

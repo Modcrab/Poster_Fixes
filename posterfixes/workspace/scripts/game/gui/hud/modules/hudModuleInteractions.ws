@@ -159,6 +159,12 @@ class CR4HudModuleInteractions extends CR4HudModuleBase
 		
 		
 		currentlyShow = bShowInteraction || ( displayEntity ) || bShowFocusInteractions || ( bShowHoldIndicator && !thePlayer.IsInNonGameplayCutscene() );
+		// modcrab++
+		if (thePlayer.IsActionBlockedBy( EIAB_Interactions, 'Poster'))
+		{
+			currentlyShow = false;
+		}
+		// modcrab--
 		if ( m_previouslyShow != currentlyShow )
 		{
 			m_previouslyShow = currentlyShow;
@@ -702,6 +708,14 @@ class CR4HudModuleInteractions extends CR4HudModuleBase
 	{
 		m_forceUpdate = true;
 	}
+
+	// modcrab++
+	public function ModcrabForceHideForPoster()
+	{		
+		m_previouslyShow = false;
+		ShowElement(false, true);
+	}
+	// modcrab--
 }
 
 exec function yen1()
