@@ -1,0 +1,3 @@
+[modPosterFixes]
+modPosterFixesBlendInDurationSeconds=1
+modPosterFixesBlendOutDurationSeconds=1

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<UserConfig>
+		<Group id="modPosterFixes" displayName="Mods.mod_poster_fixes_display_name">
+			<PresetsArray>
+				<Preset id="0" displayName="mod_poster_fixes_blend_durations_default">
+					<Entry varId="modPosterFixesBlendInDurationSeconds" value="1"/>
+					<Entry varId="modPosterFixesBlendOutDurationSeconds" value="1"/>
+				</Preset>
+			</PresetsArray>
+			<VisibleVars>
+				<Var id="modPosterFixesBlendInDurationSeconds" displayName="mod_poster_fixes_blend_in_duration_seconds" displayType="SLIDER;0;5;5"/>
+				<Var id="modPosterFixesBlendOutDurationSeconds" displayName="mod_poster_fixes_blend_out_duration_seconds" displayType="SLIDER;0;5;5"/>
+			</VisibleVars>
+		</Group>
+</UserConfig>

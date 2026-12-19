@@ -1,11 +1,11 @@
 {
     "name": "posterfixes",
     "modName": "Poster Fixes",
-    "version": "1.0rc2",
+    "version": "1.0rc3",
     "gameVersion": "29",
     "description": "A mod for The Witcher 3. Fixes several issues with the poster menu.",
     "author": "",
-    "idSpace": 10000000,
+    "idSpace": 98376529,
     "workshopId": 0,
     "succesfullyCooked": true,
     "dependencies": [],

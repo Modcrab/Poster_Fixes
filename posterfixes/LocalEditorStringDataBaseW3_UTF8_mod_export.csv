@@ -1,0 +1,7 @@
+ID;RESOURCE;PROPERTY;VOICEOVER;KEY;BR;CZ;UA;RU;AR;TR;CN;PL;IT;FR;DE;ZH;ESMX;EN;KR;ES;JP;HU
+98376534;CUSTOM;All;;preset_Mods_mod_poster_fixes_display_name;;;;;;;;;;;;;;Poster Fixes;;;;
+98376529;CUSTOM;All;;panel_mod_poster_fixes_display_name;;;;;;;;;;;;;;Poster Fixes;;;;
+98376530;CUSTOM;All;;option_mod_poster_fixes_blend_in_duration_seconds;;;;;;;;;;;;;;Blend in duration instead of sharp cut (s);;;;
+98376531;CUSTOM;All;;option_mod_poster_fixes_blend_out_duration_seconds;;;;;;;;;;;;;;Blend out duration instead of sharp cut (s);;;;
+98376532;CUSTOM;All;;panel_Mods;;;;;;;;;;;;;;Mods;;;;
+98376533;CUSTOM;All;;preset_value_mod_poster_fixes_blend_durations_default;;;;;;;;;;;;;;Default;;;;
