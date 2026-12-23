@@ -5262,16 +5262,16 @@
             "dataCRC": 11307267256904353497
         },
         {
-            "path": "scripts\\annotation.ws",
-            "level": 0,
-            "seed": 1,
-            "id": "7FC62267-D0D92013-37AAD889-4F8F0A6F"
-        },
-        {
             "path": "scripts\\game\\gui\\hud\\modules\\hudmoduleinteractions.ws",
             "level": 0,
             "seed": 1,
             "id": "4B37B98B-F30A9896-A3C1E711-E803EF02"
+        },
+        {
+            "path": "scripts\\posterfixesannotation.ws",
+            "level": 0,
+            "seed": 1,
+            "id": "9FD1D65F-7A9BF3E1-F5AE3C9D-FFA15808"
         }
     ]
 }
