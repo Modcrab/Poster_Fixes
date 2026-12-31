@@ -1,9 +1,9 @@
 {
     "name": "posterfixes",
     "modName": "Poster Fixes",
-    "version": "1.0rc4",
+    "version": "1.0rc6",
     "gameVersion": "29",
-    "description": "A mod for The Witcher 3. Fixes several issues with the poster menu.",
+    "description": "Fixes placeholder text being briefly visible when opening the poster menu. Fixes the interaction prompt briefly flickering when exiting the poster menu. Optionally adds smooth camera transitions for posters which lacked them.",
     "thumbnail": "",
     "author": "Modcrab",
     "idSpace": 98376529,

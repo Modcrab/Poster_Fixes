@@ -7,10 +7,14 @@
 					<Entry varId="modPosterFixesBlendInDurationSeconds" value="1"/>
 					<Entry varId="modPosterFixesBlendOutDurationSeconds" value="1"/>
 				</Preset>
+				<Preset id="1" displayName="mod_poster_fixes_blend_durations_off">
+					<Entry varId="modPosterFixesBlendInDurationSeconds" value="0"/>
+					<Entry varId="modPosterFixesBlendOutDurationSeconds" value="0"/>
+				</Preset>
 			</PresetsArray>
 			<VisibleVars>
-				<Var id="modPosterFixesBlendInDurationSeconds" displayName="mod_poster_fixes_blend_in_duration_seconds" displayType="SLIDER;0;5;5"/>
-				<Var id="modPosterFixesBlendOutDurationSeconds" displayName="mod_poster_fixes_blend_out_duration_seconds" displayType="SLIDER;0;5;5"/>
+				<Var id="modPosterFixesBlendInDurationSeconds" displayName="mod_poster_fixes_blend_in_duration_seconds" displayType="SLIDER;0;3;60"/>
+				<Var id="modPosterFixesBlendOutDurationSeconds" displayName="mod_poster_fixes_blend_out_duration_seconds" displayType="SLIDER;0;3;60"/>
 			</VisibleVars>
 		</Group>
 </UserConfig>
